@@ -1,0 +1,105 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<map version="1.10" tiledversion="1.11.2" orientation="orthogonal" renderorder="right-down" width="20" height="15" tilewidth="32" tileheight="32" infinite="0" nextlayerid="6" nextobjectid="35">
+ <tileset firstgid="1" name="testtiles" tilewidth="32" tileheight="32" tilecount="300" columns="20">
+  <image source="../textures/generic_platformer_mockup.png" width="640" height="480"/>
+ </tileset>
+ <tileset firstgid="301" name="monsters" tilewidth="32" tileheight="32" tilecount="156" columns="12">
+  <image source="../textures/monsters.png" trans="000000" width="384" height="416"/>
+ </tileset>
+ <tileset firstgid="457" name="spike" tilewidth="32" tileheight="32" tilecount="36" columns="6">
+  <image source="../textures/spike.png" trans="000000" width="200" height="200"/>
+ </tileset>
+ <tileset firstgid="493" name="tilemap_packed" tilewidth="8" tileheight="8" tilecount="900" columns="45">
+  <image source="../textures/tilemap_packed.png" trans="000000" width="360" height="162"/>
+ </tileset>
+ <objectgroup id="3" name="Entities">
+  <object id="7" name="player_spawn" type="player" x="9.81094" y="227.287" width="31.068" height="31.068">
+   <properties>
+    <property name="defId" value="player"/>
+    <property name="id" value="melody"/>
+    <property name="type" value="player"/>
+   </properties>
+  </object>
+  <object id="29" name="slime_bot" x="348.288" y="312.315" width="26.1625" height="31.068">
+   <properties>
+    <property name="defId" value="slime"/>
+    <property name="id" value="slime"/>
+    <property name="patrolMaxX" type="float" value="450"/>
+    <property name="patrolMinX" type="float" value="200"/>
+    <property name="type" value="enemy"/>
+   </properties>
+  </object>
+  <object id="30" name="slime_top" x="542.872" y="27.7976" width="31.068" height="31.068">
+   <properties>
+    <property name="defId" value="slime"/>
+    <property name="id" value="slime"/>
+    <property name="patrolMaxX" type="float" value="450"/>
+    <property name="patrolMinX" type="float" value="200"/>
+    <property name="type" value="enemy"/>
+   </properties>
+  </object>
+  <object id="33" name="tree" x="124.272" y="26.1625" width="65.4062" height="67.0414">
+   <properties>
+    <property name="defId" value="npc"/>
+    <property name="id " value="tree1"/>
+    <property name="type" value="npc"/>
+   </properties>
+  </object>
+ </objectgroup>
+ <objectgroup id="5" name="Hazards">
+  <object id="32" name="spike2" x="327.031" y="37.6086" width="16.3516" height="24.5273">
+   <properties>
+    <property name="defId" value="spike"/>
+    <property name="id " value="spike"/>
+    <property name="type" value="hazard"/>
+   </properties>
+  </object>
+  <object id="31" name="spike1" x="549.412" y="322.126" width="11.4461" height="29.4328">
+   <properties>
+    <property name="defId" value="spike"/>
+    <property name="id " value="spike"/>
+    <property name="type" value="hazard"/>
+   </properties>
+  </object>
+ </objectgroup>
+ <objectgroup id="4" name="Solids">
+  <object id="8" x="0" y="286.152" width="89.9336" height="192.948"/>
+  <object id="9" x="94.839" y="318.855" width="94.839" height="160.245"/>
+  <object id="10" x="189.678" y="353.194" width="94.839" height="93.2039"/>
+  <object id="11" x="186.408" y="444.762" width="35.9734" height="32.7031"/>
+  <object id="13" x="312.315" y="361.369" width="148.799" height="45.7844"/>
+  <object id="15" x="480.736" y="348.288" width="156.975" height="129.177"/>
+  <object id="16" x="575.575" y="287.787" width="63.7711" height="62.1359"/>
+  <object id="17" x="608.278" y="253.449" width="31.068" height="34.3383"/>
+  <object id="18" x="513.439" y="191.313" width="55.5953" height="32.7031"/>
+  <object id="19" x="287.787" y="163.516" width="186.408" height="62.1359"/>
+  <object id="20" x="161.88" y="127.542" width="153.705" height="58.8656"/>
+  <object id="21" x="98.1094" y="98.1094" width="152.069" height="27.7976"/>
+  <object id="22" x="317.22" y="62.1359" width="65.4062" height="19.6219"/>
+  <object id="23" x="387.532" y="130.812" width="24.5273" height="6.54062"/>
+  <object id="24" x="448.033" y="60.5008" width="191.313" height="31.068"/>
+  <object id="25" x="479.101" y="96.4742" width="156.975" height="24.5273"/>
+  <object id="26" x="740.726" y="259.99"/>
+  <object id="27" x="281.247" y="359.734" width="37.6086" height="19.6219"/>
+  <object id="28" x="448.033" y="361.369" width="27.7976" height="16.3516"/>
+ </objectgroup>
+ <layer id="1" name="Calque de Tuiles 1" width="20" height="15">
+  <data encoding="csv">
+1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,218,219,219,220,
+1,1,1,1,97,98,1,1,1,1,211,1,110,111,30,122,238,199,239,240,
+1,1,1,183,117,118,201,1,1,1,172,173,130,131,46,47,47,47,47,47,
+1,1,1,46,50,50,50,234,211,124,192,193,211,1,1,67,68,68,68,68,
+121,122,123,124,157,253,253,253,50,234,212,213,214,211,1,1,218,219,219,219,
+141,142,143,144,1,157,69,69,69,253,51,51,51,51,51,122,218,219,219,219,
+1,1,1,1,1,1,1,1,1,67,69,69,69,69,71,142,159,55,219,219,
+1,1,1,184,185,186,1,1,1,1,1,1,1,1,1,1,218,179,219,199,
+1,237,1,204,205,206,1,1,1,1,1,1,1,1,1,1,218,219,219,257,
+48,48,234,224,225,226,1,1,1,1,1,1,1,1,1,1,218,219,137,279,
+253,253,253,48,48,234,237,202,35,36,38,38,38,38,39,26,238,239,157,158,
+253,253,253,253,253,253,48,48,234,56,57,57,57,57,59,257,232,48,48,48,
+253,253,253,253,253,253,253,253,282,1,1,1,1,1,1,277,253,253,253,253,
+253,253,253,253,253,253,262,263,264,265,265,265,276,276,276,277,253,253,253,253,
+253,253,253,253,253,253,282,283,283,288,288,285,288,288,288,272,253,253,253,253
+</data>
+ </layer>
+</map>
