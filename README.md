@@ -16,27 +16,27 @@ directement a partir des fichiers configuration de Tiled et JSON. Ce projet a é
 - `lwjgl3`: L'implementation pour platforme de bureau, utilisant LWJGL3 et permettant d'executer et de tester le moteur sur PC.
 
 ## Structure
-
+```
 CascadingMelody/
 ├── core/
 │   ├── src/main/java/
 │   │   └── com/cascadingmelody/
-│   │       ├── engine/        # Generic game engine code
-│   │       └── game/          # Game-specific implementation
+│   │       ├── engine/        
+│   │       └── game/         
 │   └── assets/
-│       ├── maps/              # Tiled maps (.tmx)
+│       ├── maps/              
 │       └── defs/
-│           └── entities.json  # Entity definitions (JSON)
+│           └── entities.json  
 │
 ├── lwjgl3/
-│   └── src/main/java/         # Desktop launcher
+│   └── src/main/java/         
 │
 ├── build.gradle
 ├── settings.gradle
 ├── gradlew
 ├── gradlew.bat
 └── README.md
-
+```
 ## Instructions
 
 ### Etape 1: Clone/Download
